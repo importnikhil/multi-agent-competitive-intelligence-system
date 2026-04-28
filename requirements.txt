@@ -1,0 +1,35 @@
+# LLM / Environment
+openai
+python-dotenv
+
+# Data Models / Validation
+pydantic
+
+# Data Processing / Analysis
+pandas
+numpy
+
+# Financial / Retrieval APIs
+yfinance
+duckduckgo-search
+wikipedia
+requests
+
+# Parsing / HTML / XML
+beautifulsoup4
+lxml
+
+# Visualization / Notebook Experimentation
+matplotlib
+seaborn
+plotly
+
+# Machine Learning / Utilities
+scikit-learn
+
+# Notebook Runtime
+notebook
+ipykernel
+
+# Document Generation
+python-docx
